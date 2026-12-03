@@ -1,9 +1,12 @@
-const formatjs = require("eslint-plugin-formatjs");
+const { defineConfig } = require("eslint/config");
+
+// eslint-plugin-formatjs is ESM-only since v6; require() returns the module namespace
+const formatjs = require("eslint-plugin-formatjs").default;
 
 /**
  * @fileoverview ESLint configuration for formatjs
  */
-module.exports = [
+module.exports = defineConfig([
   {
     extends: [formatjs.configs.recommended],
     files: ["**/*.ts", "**/*.tsx", "**/*.d.ts"],
@@ -14,4 +17,4 @@ module.exports = [
       "formatjs/no-literal-string-in-jsx": "off",
     },
   },
-];
+]);

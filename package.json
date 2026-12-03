@@ -17,14 +17,14 @@
   },
   "homepage": "https://github.com/sevencooks-gmbh-co-kg/eslint-config-sevencooks-expo#readme",
   "peerDependencies": {
-    "eslint": "^9.39.1"
+    "eslint": "^9.39.5"
   },
   "dependencies": {
-    "@eslint/compat": "^1.4.1",
-    "eslint": "^9.39.1",
-    "eslint-config-expo": "^9.2.0",
-    "eslint-plugin-formatjs": "^5.4.2",
+    "@eslint/compat": "^2.1.1",
+    "eslint": "^9.39.5",
+    "eslint-config-expo": "~57.0.2",
+    "eslint-plugin-formatjs": "^8.4.1",
     "eslint-plugin-react-native": "^5.0.0",
-    "eslint-plugin-testing-library": "^7.13.5"
+    "eslint-plugin-testing-library": "^7.16.3"
   }
 }
